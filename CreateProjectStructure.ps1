@@ -1,21 +1,29 @@
 # Define the project structure
 $directories = @(
     "src/redux",
+    
     "src/hooks/api",
     "src/hooks/data",
     "src/hooks/pages",
+
     "src/components/atoms/Button",
     "src/components/molecules/FormField",
     "src/components/organisms/Header",
-    "src/views/authenticated/Dashboard",
-    "src/views/authenticated/Profile/components",
-    "src/views/readonly/Home",
-    "src/views/readonly/About",
-    "src/views/readonly/components",
+
+    "src/pages/authenticated/Dashboard/components",
+    "src/pages/authenticated/Profile/components",
+
+    "src/pages/static/Home",
+    "src/pages/static/About",
+
+    "src/pages/passthrough",
+
     "src/contexts/global",
     "src/contexts/pages",
+
     "src/infrastructure/api",
     "src/infrastructure/persistence",
+
     "src/routes",
     "src/styles",
     "src/types",
@@ -24,46 +32,81 @@ $directories = @(
 )
 
 $files = @{
+
+    # App Entry
     "src/App.tsx" = ""
     "src/main.tsx" = ""
+
+    # Config
     "src/config/env.ts" = ""
+
+    # Redux
     "src/redux/store.ts" = ""
     "src/redux/selectors.ts" = ""
+    "src/redux/exampleSlice.ts" = ""
+
+    # Hooks
     "src/hooks/api/useAuthApi.ts" = ""
     "src/hooks/api/useUserApi.ts" = ""
     "src/hooks/data/useUserData.ts" = ""
     "src/hooks/pages/useProfilePage.ts" = ""
+
+    # Components
     "src/components/atoms/Button/Button.tsx" = ""
     "src/components/atoms/Button/Button.module.css" = ""
+
     "src/components/molecules/FormField/FormField.tsx" = ""
     "src/components/molecules/FormField/FormField.module.css" = ""
+
     "src/components/organisms/Header/Header.tsx" = ""
     "src/components/organisms/Header/Header.module.css" = ""
-    "src/views/authenticated/Dashboard/Dashboard.tsx" = ""
-    "src/views/authenticated/Dashboard/useDashboardLogic.ts" = ""
-    "src/views/authenticated/Dashboard/components/Chart.tsx" = ""
-    "src/views/authenticated/Dashboard/components/Chart.module.css" = ""
-    "src/views/readonly/Home/Home.tsx" = ""
-    "src/views/readonly/Home/useHomeLogic.ts" = ""
-    "src/views/readonly/About/About.tsx" = ""
-    "src/views/readonly/About/useAboutLogic.ts" = ""
-    "src/views/readonly/components/Banner.tsx" = ""
-    "src/views/readonly/components/Banner.module.css" = ""
+
+    # Pages - Authenticated
+    "src/pages/authenticated/Dashboard/Dashboard.tsx" = ""
+    "src/pages/authenticated/Dashboard/useDashboardLogic.ts" = ""
+    "src/pages/authenticated/Dashboard/components/Chart.tsx" = ""
+    "src/pages/authenticated/Dashboard/components/Chart.module.css" = ""
+
+    "src/pages/authenticated/Profile/Profile.tsx" = ""
+    "src/pages/authenticated/Profile/useProfileLogic.ts" = ""
+
+    # Pages - Static
+    "src/pages/static/Home/Home.tsx" = ""
+    "src/pages/static/Home/useHomeLogic.ts" = ""
+
+    "src/pages/static/About/About.tsx" = ""
+    "src/pages/static/About/useAboutLogic.ts" = ""
+
+    # Pages - Passthrough
+    "src/pages/passthrough/ExternalRedirect.tsx" = ""
+
+    # Contexts
     "src/contexts/global/AuthContext.tsx" = ""
     "src/contexts/pages/ProfileContext.tsx" = ""
+
+    # Infrastructure
     "src/infrastructure/api/axiosInstance.ts" = ""
     "src/infrastructure/api/authService.ts" = ""
     "src/infrastructure/api/userService.ts" = ""
+
     "src/infrastructure/persistence/authStorage.ts" = ""
+
+    # Routes
     "src/routes/AppRouter.tsx" = ""
     "src/routes/AuthenticatedRoutes.tsx" = ""
-    "src/routes/ReadonlyRoutes.tsx" = ""
+    "src/routes/StaticRoutes.tsx" = ""
     "src/routes/ProtectedRoute.tsx" = ""
+
+    # Styles
     "src/styles/global.css" = ""
     "src/styles/variables.css" = ""
     "src/styles/mixins.css" = ""
+
+    # Types
     "src/types/User.ts" = ""
     "src/types/ApiResponse.ts" = ""
+
+    # Utils
     "src/utils/formatDate.ts" = ""
     "src/utils/formatDate.test.ts" = ""
 }

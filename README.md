@@ -296,7 +296,6 @@ You write code → tools validate and format it automatically → cleaner, safer
   3. Prettier formats the file  
 
 ---
-
 #### Why this matters
 
 - Eliminates manual formatting  
@@ -339,13 +338,15 @@ You write code → save → code is linted and formatted automatically
     │ ├── organisms
     │ │ └── Header
 
-    ├── views
+    ├── pages
     │ ├── authenticated
     │ │ ├── Dashboard
     │ │ └── Profile
-    │ ├── readonly
+    │ ├── static
     │ │ ├── Home
     │ │ └── About
+    │ ├── passthrough
+    │ │ └── [ExternalRedirects]
 
     ├── contexts
     │ ├── global
@@ -362,3 +363,7 @@ You write code → save → code is linted and formatted automatically
     ├── config
     ├── App.tsx
     └── main.tsx
+
+---
+
+> ℹ️ A `createProjectStructure.ps1` script is already included in this folder to generate this structure automatically.
